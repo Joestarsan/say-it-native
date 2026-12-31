@@ -149,3 +149,10 @@ test('the name of the app is not a forgotten translation', () => {
   assert.doesNotMatch(out, /appTitle/);
   assert.match(out, /tab  \(leftover\)/);
 });
+
+test('every installer can read the head of SKILL.md', () => {
+  const head = readFileSync(join(root, 'SKILL.md'), 'utf8').match(/^---\n([\s\S]*?)\n---\n/)[1].split('\n').map((line) => line.match(/^([a-z]+): (.+)$/));
+  assert.deepEqual(head.map((m) => m?.[1]), ['name', 'description', 'license']);
+  for (const [, , value] of head) assert.doesNotMatch(value, /: | #|^["'[{>|*&!%@`]/); // strict YAML refuses these in plain text
+  assert.ok(head[1][2].length <= 1024);
+});

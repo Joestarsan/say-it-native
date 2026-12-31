@@ -1,6 +1,6 @@
 ---
 name: say-it-native
-description: Translate an app or a website into other languages, or check and fix the translations it already has. Use it before you write or edit any locale file, for requests like: translate my app, add Spanish, localize this project, add a language, update missing or outdated strings, are the German translations any good, make it say du instead of Sie. Finds mixed formal and informal tone (Sie or du, vous or tu, вы or ты), two names for one thing, leftover English, lost placeholders, wrong numbers and wrong plural forms. Works on Flutter .arb files and .json locale files (i18next, react-i18next, next-intl, FormatJS, ICU). You translate, a script checks every string, a second reader reads as a native speaker. No API key.
+description: Translate an app or a website into other languages, or check and fix the translations it already has. Use it before you write or edit any locale file, for requests like "translate my app", "add Spanish", "localize this project", "update the missing strings", "are the German translations any good" or "make it say du instead of Sie". Finds mixed formal and informal tone (Sie or du, vous or tu, вы or ты), two names for one thing, leftover English, lost placeholders, wrong numbers and wrong plural forms. Works on Flutter .arb files and .json locale files (i18next, react-i18next, next-intl, FormatJS, ICU). You translate, a script checks every string, a second reader reads as a native speaker. No API key.
 license: MIT
 ---
 
