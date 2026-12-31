@@ -1,0 +1,7 @@
+[
+  { "key": "historyFinished", "text": "Wysłuchane w tym tygodniu: {count, plural, one{1 odcinek} few{{count} odcinki} many{{count} odcinków} other{{count} odcinka}}", "why": "\"skończyłeś\" speaks only to men" },
+  { "key": "transcriptOpen", "text": "Śledź tekst", "why": "\"Czytaj razem\" means reading together with another person" },
+  { "key": "followButton", "text": "Subskrybuj", "why": "has a natural opposite that fits a small button" },
+  { "key": "unfollowButton", "text": "Odsubskrybuj", "why": "\"Nie obserwuj\" reads as an order not to look" },
+  { "key": "shareText", "text": "Posłuchaj „{title}” w Larkcast: {link}", "why": "a title without quotes melts into the sentence" }
+]

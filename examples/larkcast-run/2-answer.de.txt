@@ -1,0 +1,14 @@
+warn   tabDownloads  (leftover)
+       "Downloads"
+       the same as the source. If that is right, add "Downloads" to "keep" of this language
+error  unfollowButton  (length)
+       "Nicht mehr folgen"
+       "Nicht mehr folgen" is 17 characters, the place has 14
+error  downloadFailed  (glossary)
+       "Die Folge konnte nicht heruntergeladen werden. Prüfe deine Verbindung und versuche es noch einmal."
+       "download" must be "Download*" or "herunterlad*" or "lad*" or "lädt" here
+error  downloadsWifiOnly  (keep)
+       "Nur über WLAN herunterladen"
+       "Wi-Fi" is on the keep list and must stay as it is
+
+3 of 41 need repair. Nothing was written. Fix them and send the whole batch again.

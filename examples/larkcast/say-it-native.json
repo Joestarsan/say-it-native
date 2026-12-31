@@ -1,0 +1,41 @@
+{
+  "confirmed": true,
+  "source": "en",
+  "files": ["lib/l10n/app_{lang}.arb"],
+  "style": "flutter",
+  "about": "Larkcast is a podcast player for the phone. Short, warm, plain. Buttons are verbs.",
+  "keep": ["Larkcast"],
+  "maxLength": { "tab*": 13, "*Button": 14 },
+  "languages": {
+    "de": {
+      "address": "informal",
+      "glossary": {
+        "episode": ["Folge*"],
+        "queue": ["Warteschlange*"],
+        "sleep timer": ["Schlaftimer*"],
+        "download": ["Download*", "herunterlad*", "heruntergeladen*", "lad*", "lädt"]
+      },
+      "keep": ["Downloads"]
+    },
+    "pl": {
+      "address": "informal",
+      "glossary": {
+        "episode": ["odcin*"],
+        "queue": ["kolej*"],
+        "sleep timer": ["wyłącznik* czasow*"],
+        "download": ["pobr*", "pobier*", "pobran*"]
+      },
+      "keep": ["Wi-Fi"]
+    },
+    "ru": {
+      "address": "formal",
+      "glossary": {
+        "episode": ["выпуск*"],
+        "queue": ["очеред*"],
+        "sleep timer": ["таймер* сна"],
+        "download": ["скача*", "скачива*", "загруз*"]
+      },
+      "keep": ["Wi-Fi"]
+    }
+  }
+}

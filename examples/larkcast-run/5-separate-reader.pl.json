@@ -1,0 +1,5 @@
+[
+  {"key": "speedHint", "text": "Większość słuchaczy wybiera 1,25x.", "why": "\"Lubi 1,25x\" is a word-for-word copy of \"likes 1.25x\". Polish speakers do not say they \"like\" a speed setting. They choose it, so \"wybiera\" sounds natural."},
+  {"key": "offlineBanner", "text": "Jesteś offline. Nadal możesz słuchać pobranych odcinków.", "why": "\"Odcinki nadal działają\" is copied word for word. In Polish an episode doesn't \"work\". You can still listen to it."},
+  {"key": "shareText", "text": "Posłuchaj „{title}” w aplikacji Larkcast: {link}", "why": "\"w Larkcast\" leaves a masculine name ending in a consonant without its case ending, which sounds off. The inflected \"w Larkcaście\" looks clumsy with English spelling, so \"w aplikacji Larkcast\" is the natural way out."}
+]

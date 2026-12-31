@@ -1,0 +1,5 @@
+error  unfollowButton  (length)
+       "Przestań obserwować"
+       "Przestań obserwować" is 19 characters, the place has 14
+
+1 of 41 need repair. Nothing was written. Fix them and send the whole batch again.

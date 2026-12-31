@@ -1,0 +1,13 @@
+{
+  "name": "say-it-native",
+  "version": "0.1.0",
+  "description": "Translate your app with AI, without the embarrassing mistakes. Agent skill for Claude Code, Codex and Cursor: app localization (i18n) for Flutter ARB, i18next, next-intl and ICU JSON. Checks tone, glossary, placeholders and plural forms.",
+  "type": "module",
+  "bin": { "say-it-native": "say-it-native.mjs" },
+  "files": ["say-it-native.mjs", "src", "SKILL.md"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["translation", "ai-translation", "localization", "i18n", "l10n", "internationalization", "agent-skill", "claude-code", "codex", "flutter", "arb", "i18next", "react-i18next", "next-intl", "icu", "glossary", "plural"],
+  "author": "Joestarsan",
+  "license": "MIT"
+}

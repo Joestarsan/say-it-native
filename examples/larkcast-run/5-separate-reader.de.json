@@ -1,0 +1,4 @@
+[
+  {"key": "unfollowButton", "text": "Abo beenden", "why": "„Abbestellen“ is what you say about a newsletter or an order, not a podcast, and it doesn't pair with the „Abonnieren“ button next to it. „Abo beenden“ is the usual opposite of „Abonnieren“ in German apps."},
+  {"key": "queueClearQuestion", "text": "Die ganze Warteschlange leeren?", "why": "Without the article, „Ganze Warteschlange leeren?“ reads like a clipped word-for-word translation. A native speaker would say „Die ganze Warteschlange leeren?“."}
+]

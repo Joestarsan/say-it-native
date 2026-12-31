@@ -1,0 +1,7 @@
+[
+  { "key": "transcriptOpen", "text": "Следить по тексту", "why": "\"Читать вместе\" means reading together with another person" },
+  { "key": "tabDownloads", "text": "Скачанное", "why": "the button says \"Скачать\", the tab said \"Загрузки\": two names for one thing" },
+  { "key": "downloadsKept", "text": "Скачанные выпуски остаются на телефоне ещё 30 дней после прослушивания.", "why": "same word as the tab" },
+  { "key": "offlineBanner", "text": "Вы не в сети. Скачанные выпуски по-прежнему доступны.", "why": "same word as the tab" },
+  { "key": "queueRemovedMany", "text": "{count, plural, one{{count} выпуск удалён из очереди} few{{count} выпуска удалены из очереди} many{{count} выпусков удалено из очереди} other{{count} выпуска удалено из очереди}}", "why": "\"5 выпусков удалены\" is a grammar mistake" }
+]

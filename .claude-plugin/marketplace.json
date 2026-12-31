@@ -1,0 +1,14 @@
+{
+  "name": "say-it-native",
+  "owner": {
+    "name": "Joestarsan"
+  },
+  "description": "Translate your app with AI, without the embarrassing mistakes. Agent skill for Claude Code, Codex and Cursor: app localization (i18n) for Flutter ARB, i18next, next-intl and ICU JSON. Checks tone, glossary, placeholders and plural forms.",
+  "plugins": [
+    {
+      "name": "say-it-native",
+      "source": "./",
+      "description": "Translate your app with AI, without the embarrassing mistakes. Agent skill for Claude Code, Codex and Cursor: app localization (i18n) for Flutter ARB, i18next, next-intl and ICU JSON. Checks tone, glossary, placeholders and plural forms."
+    }
+  ]
+}

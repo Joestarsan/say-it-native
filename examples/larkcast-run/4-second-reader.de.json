@@ -1,0 +1,7 @@
+[
+  { "key": "followButton", "text": "Abonnieren", "why": "\"Folgen\" is also the word for episodes, on this page it reads like a heading" },
+  { "key": "unfollowButton", "text": "Abbestellen", "why": "goes with \"Abonnieren\", and \"Entfolgen\" is social network slang" },
+  { "key": "queueEmptyBody", "text": "Füge eine Folge hinzu, dann wartet sie hier auf dich.", "why": "the word order was English" },
+  { "key": "downloadsKept", "text": "Zu Ende gehörte Downloads bleiben noch 30 Tage auf deinem Handy.", "why": "shorter, and nobody reads a sentence with \"nachdem\" on a phone" },
+  { "key": "speedHint", "text": "Die meisten hören gern mit 1,25x.", "why": "\"mögen 1,25x\" sounds as if they like the number" }
+]

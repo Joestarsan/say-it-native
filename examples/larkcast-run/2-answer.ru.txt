@@ -1,0 +1,23 @@
+error  newEpisodes  (plural)
+       "{count, plural, =0{Сегодня ничего нового} one{1 новый выпуск} few{{count} новых выпуска} many{{count} новых выпусков} other{{count} нового выпуска}}"
+       21 shows "1 новый выпуск": "one" also answers for 21, 31, 41 and more, write {count} in it
+error  minutesLeft  (plural)
+       "{minutes, plural, one{Осталась 1 минута} few{Осталось {minutes} минуты} many{Осталось {minutes} минут} other{Осталось {minutes} минуты}}"
+       21 shows "Осталась 1 минута": "one" also answers for 21, 31, 41 and more, write {minutes} in it
+error  queueRemovedMany  (plural)
+       "{count, plural, one{Выпуск удалён из очереди} few{{count} выпуска удалены из очереди} many{{count} выпусков удалены из очереди} other{{count} выпуска удалены из очереди}}"
+       21 shows "Выпуск удалён из очереди": "one" also answers for 21, 31, 41 and more, write {count} in it
+error  downloadsDelete  (plural)
+       "{count, plural, one{Удалить выпуск} few{Удалить {count} выпуска} many{Удалить {count} выпусков} other{Удалить {count} выпуска}}"
+       21 shows "Удалить выпуск": "one" also answers for 21, 31, 41 and more, write {count} in it
+error  downloadsWifiOnly  (glossary)
+       "Скачивать только по Wi-Fi"
+       "download" must be "скача*" or "загруз*" here
+error  sleepTimerIn  (plural)
+       "{minutes, plural, one{Воспроизведение остановится через 1 минуту} few{Воспроизведение остановится через {minutes} минуты} many{Воспроизведение остановится через {minutes} минут} other{Воспроизведение остановится через {minutes} минуты}}"
+       21 shows "Воспроизведение остановится через 1 минуту": "one" also answers for 21, 31, 41 and more, write {minutes} in it
+error  historyFinished  (plural)
+       "На этой неделе вы дослушали {count, plural, one{1 выпуск} few{{count} выпуска} many{{count} выпусков} other{{count} выпуска}}"
+       21 shows "1 выпуск": "one" also answers for 21, 31, 41 and more, write {count} in it
+
+7 of 41 need repair. Nothing was written. Fix them and send the whole batch again.

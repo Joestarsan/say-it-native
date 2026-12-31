@@ -1,0 +1,4 @@
+[
+  {"key": "speedHint", "text": "Большинство слушателей выбирают 1,25x.", "why": "«Нравится 1,25x» is a word-for-word copy of \"like 1.25x\". Using a bare number as the subject of «нравится» sounds odd in Russian. With a speed, people say they «выбирают» (choose) it."},
+  {"key": "reviewAsk", "text": "Нравится Larkcast? Поделитесь мнением.", "why": "«Расскажите, что вы думаете» copies \"tell us what you think\" and is left hanging without «о чём». The usual phrase for asking for a review is «Поделитесь мнением»."}
+]
